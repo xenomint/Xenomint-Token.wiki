@@ -8,5 +8,5 @@ This Wiki provides detailed information about the Xenomint project, including te
 - [Governance](#governance)
 - [Roadmap](#roadmap)
 - [Security](#security)
-- [Contact Information](#contact-information)
+- [Contact Information](https://github.com/xenomint/Xenomint-Token/wiki/Contact-Information)
 
